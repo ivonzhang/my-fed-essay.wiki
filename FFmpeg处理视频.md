@@ -10,8 +10,8 @@ ffmpeg 是一款非常强大的音视频处理工具，它可以完成对视频�
 `ffmpeg -i video.mp4 -t 00:00:50 -c copy small-1.mp4 -ss 00:00:50 -codec copy small-2.mp4`
 
 * Convert video from one format to another
-```ffmpeg -i youtube.flv -c:v libx264 filename.mp4
-ffmpeg -i video.wmv -c:v libx264 -preset ultrafast video.mp4
+`ffmpeg -i youtube.flv -c:v libx264 filename.mp4`
+`ffmpeg -i video.wmv -c:v libx264 -preset ultrafast video.mp4`
 
 * More
 
